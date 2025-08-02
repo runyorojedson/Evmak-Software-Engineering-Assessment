@@ -1,0 +1,904 @@
+{
+	"info": {
+		"_postman_id": "9ce9b0d4-4fb5-41b8-9ddd-526c387b7239",
+		"name": "Parking Management System - Evmak",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "38736319"
+	},
+	"item": [
+		{
+			"name": "Users",
+			"item": [
+				{
+					"name": "Get All Users",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/users",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Users by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/users/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"users",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Users",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"username\": \"jdoe\",\n  \"passwordHash\": \"hashed_password\",\n  \"fullName\": \"John Doe\",\n  \"email\": \"jdoe@example.com\",\n  \"phoneNumber\": \"+255700000001\",\n  \"role\": \"USER\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/users",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Users",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"fullName\": \"Johnathan Doe\",\n  \"email\": \"john@example.com\",\n  \"phoneNumber\": \"+255700000002\",\n  \"role\": \"ADMIN\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/users/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"users",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Users",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/users/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"users",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Vehicles",
+			"item": [
+				{
+					"name": "Get All Vehicles",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/vehicles",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"vehicles"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Vehicles by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/vehicles/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"vehicles",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Vehicles",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"user\": {\n    \"id\": 1\n  },\n  \"plateNumber\": \"T123ABC\",\n  \"model\": \"Toyota Corolla\",\n  \"color\": \"White\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/vehicles",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"vehicles"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Vehicles",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"user\": {\n    \"id\": 1\n  },\n  \"plateNumber\": \"T456XYZ\",\n  \"model\": \"Honda Civic\",\n  \"color\": \"Black\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/vehicles/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"vehicles",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Vehicles",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/vehicles/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"vehicles",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Facilities",
+			"item": [
+				{
+					"name": "Get All Facilities",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/facilities",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"facilities"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Facilities by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/facilities/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"facilities",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Facilities",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Downtown Garage\",\n  \"facilityType\": \"GARAGE\",\n  \"address\": \"Samora Ave, Dar es Salaam\",\n  \"locationLat\": -6.814,\n  \"locationLng\": 39.288,\n  \"hourlyRate\": 1500.0,\n  \"totalSpots\": 100\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/facilities",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"facilities"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Facilities",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Downtown Garage Updated\",\n  \"facilityType\": \"STREET\",\n  \"address\": \"Updated Address\",\n  \"locationLat\": -6.8,\n  \"locationLng\": 39.3,\n  \"hourlyRate\": 1200.0,\n  \"totalSpots\": 80\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/facilities/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"facilities",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Facilities",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/facilities/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"facilities",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Spots",
+			"item": [
+				{
+					"name": "Get All Spots",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/spots",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"spots"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Spots by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/spots/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"spots",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Spots",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"facility\": {\n    \"id\": 1\n  },\n  \"spotNumber\": \"A1\",\n  \"level\": \"1\",\n  \"status\": \"AVAILABLE\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/spots",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"spots"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Spots",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"facility\": {\n    \"id\": 1\n  },\n  \"spotNumber\": \"A2\",\n  \"level\": \"2\",\n  \"status\": \"RESERVED\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/spots/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"spots",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Spots",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/spots/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"spots",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Sessions",
+			"item": [
+				{
+					"name": "Get All Sessions",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/sessions",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"sessions"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Sessions by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/sessions/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"sessions",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Sessions",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"spot\": {\n    \"id\": 1\n  },\n  \"vehicle\": {\n    \"id\": 1\n  },\n  \"user\": {\n    \"id\": 1\n  },\n  \"startTime\": \"2025-08-01T10:00:00\",\n  \"endTime\": null,\n  \"status\": \"ACTIVE\",\n  \"durationMinutes\": null\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/sessions",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"sessions"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Sessions",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"spot\": {\n    \"id\": 1\n  },\n  \"vehicle\": {\n    \"id\": 1\n  },\n  \"user\": {\n    \"id\": 1\n  },\n  \"startTime\": \"2025-08-01T10:00:00\",\n  \"endTime\": \"2025-08-01T11:00:00\",\n  \"status\": \"COMPLETED\",\n  \"durationMinutes\": 60\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/sessions/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"sessions",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Sessions",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/sessions/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"sessions",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Payments",
+			"item": [
+				{
+					"name": "Get All Payments",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/payments",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"payments"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Payments by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/payments/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"payments",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Payments",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"session\": {\n    \"id\": 1\n  },\n  \"reference\": \"PAY-0001\",\n  \"amount\": 1500.0,\n  \"currency\": \"TZS\",\n  \"method\": \"MOBILE_MONEY\",\n  \"status\": \"SUCCESS\",\n  \"createdAt\": \"2025-08-01T08:00:00\",\n  \"updatedAt\": \"2025-08-01T08:10:00\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/payments",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"payments"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Payments",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"session\": {\n    \"id\": 1\n  },\n  \"reference\": \"PAY-0001-UPDATED\",\n  \"amount\": 2000.0,\n  \"currency\": \"TZS\",\n  \"method\": \"CARD\",\n  \"status\": \"REFUNDED\",\n  \"createdAt\": \"2025-08-01T08:00:00\",\n  \"updatedAt\": \"2025-08-01T09:00:00\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/payments/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"payments",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Payments",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/payments/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"payments",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Violations",
+			"item": [
+				{
+					"name": "Get All Violations",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/violations",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"violations"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Violations by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/violations/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"violations",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Violations",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"vehicle\": {\n    \"id\": 1\n  },\n  \"facility\": {\n    \"id\": 1\n  },\n  \"violationType\": \"OVERSTAY\",\n  \"fineAmount\": 2000.0,\n  \"issuedAt\": \"2025-08-01T09:00:00\",\n  \"status\": \"UNPAID\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/violations",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"violations"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Violations",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"vehicle\": {\n    \"id\": 1\n  },\n  \"facility\": {\n    \"id\": 1\n  },\n  \"violationType\": \"NO_PAYMENT\",\n  \"fineAmount\": 3000.0,\n  \"issuedAt\": \"2025-08-01T09:30:00\",\n  \"status\": \"PAID\"\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/violations/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"violations",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Violations",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/violations/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"violations",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Pricing Rules",
+			"item": [
+				{
+					"name": "Get All Pricing Rules",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/pricing-rules",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"pricing-rules"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Pricing Rules by ID",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/pricing-rules/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"pricing-rules",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Pricing Rules",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"facility\": {\n    \"id\": 1\n  },\n  \"ruleType\": \"TIME_BASED\",\n  \"conditionText\": \"If time is between 8am-10am\",\n  \"multiplier\": 1.5,\n  \"active\": true\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/pricing-rules",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"pricing-rules"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Pricing Rules",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"facility\": {\n    \"id\": 1\n  },\n  \"ruleType\": \"DEMAND_BASED\",\n  \"conditionText\": \"If occupancy > 80%\",\n  \"multiplier\": 2.0,\n  \"active\": false\n}"
+						},
+						"url": {
+							"raw": "{{baseUrl}}/pricing-rules/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"pricing-rules",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Pricing Rules",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/pricing-rules/1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"pricing-rules",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:8080"
+		}
+	]
+}
